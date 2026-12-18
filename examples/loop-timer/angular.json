@@ -7,7 +7,7 @@
   },
   "newProjectRoot": "projects",
   "projects": {
-    "loop-timer": {
+    "timer-ng": {
       "projectType": "application",
       "schematics": {},
       "root": "",
@@ -57,10 +57,10 @@
           "builder": "@angular/build:dev-server",
           "configurations": {
             "production": {
-              "buildTarget": "loop-timer:build:production"
+              "buildTarget": "timer-ng:build:production"
             },
             "development": {
-              "buildTarget": "loop-timer:build:development"
+              "buildTarget": "timer-ng:build:development"
             }
           },
           "defaultConfiguration": "development"
